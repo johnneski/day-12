@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+/*-------------------- Header Styles -----------------*/
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+header p {
+    margin: 5px 0 0;
+    font-size: 1.2em;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+/*-------------------- Navigation Styles -----------------*/
+nav {
+    background-color: #444;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #ff6347;
+}
+/*-------------------- Main Content Styles -----------------*/
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+/*-------------------- Card Styles -----------------*/
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.card h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #333;
+}
+card p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #666;
+}
+card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+/*-------------------- skills lists -----------------*/
+.card ul {
+    list-style-type: none;
+    padding: 0;
+}
+.card ul li {
+    background-color: #f4f4f4;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 4px;
+}
+/*-------------------- audio -----------------*/
+audio{
+    width: 100%;
+    margin-top: 10px;
+}
+/*-------------------- Footer Styles -----------------*/
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+/*-------------------- Responsive Styles -----------------*/
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        margin: 10px 0;
+    }
+}
